@@ -1,4 +1,10 @@
 def bisection(f, a, b, eps):
+    if f(a) == 0:
+        return a
+
+    if f(b) == 0:
+        return b
+
     if f(a) * f(b) >= 0:
         print("Условие f(a)*f(b) < 0 не выполнено")
         return None
